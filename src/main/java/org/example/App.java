@@ -33,6 +33,17 @@ public class App {
         return m;
     }
 
+    /** 求最低分 */
+    public static int min(int[] scores) {
+        int m = scores[0];
+        for (int s : scores) {
+            if (s < m) {
+                m = s;
+            }
+        }
+        return m;
+    }
+
     public static void main(String[] args) {
         int[] scores = {88, 92, 79, 95, 61};
 
@@ -40,6 +51,7 @@ public class App {
         System.out.println("成绩：" + java.util.Arrays.toString(scores));
         System.out.printf("平均分：%.1f%n", average(scores));
         System.out.println("最高分：" + max(scores));
+        System.out.println("最低分：" + min(scores));
 
         // 验证 Maven 依赖已经进入 classpath
         try {

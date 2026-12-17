@@ -22,6 +22,11 @@ public class AppTest {
     }
 
     @Test
+    public void testMin() {
+        assertEquals(61, App.min(scores));
+    }
+
+    @Test
     public void testEmpty() {
         assertEquals(0.0, App.average(new int[0]), 0.01);
     }
