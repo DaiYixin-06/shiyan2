@@ -44,6 +44,18 @@ public class App {
         return m;
     }
 
+    /** 按分数返回成绩等级（合作者新增） */
+    public static String getLevel(int score) {
+        if (score >= 90) {
+            return "优秀";
+        } else if (score >= 80) {
+            return "良好";
+        } else if (score >= 60) {
+            return "及格";
+        }
+        return "不及格";
+    }
+
     public static void main(String[] args) {
         int[] scores = {88, 92, 79, 95, 61};
 

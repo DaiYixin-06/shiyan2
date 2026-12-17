@@ -30,4 +30,12 @@ public class AppTest {
     public void testEmpty() {
         assertEquals(0.0, App.average(new int[0]), 0.01);
     }
+
+    @Test
+    public void testGetLevel() {
+        assertEquals("优秀", App.getLevel(95));
+        assertEquals("良好", App.getLevel(83));
+        assertEquals("及格", App.getLevel(61));
+        assertEquals("不及格", App.getLevel(40));
+    }
 }
